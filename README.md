@@ -1,13 +1,12 @@
-# Coca-Cola Sales Performance Analysis Dashboard
+# Coca-Cola Sales Performance Dashboard
 
-An interactive sales analytics project built with **Tableau Desktop** using an Excel dataset. The dashboard explores sales performance, operating profit, units sold, beverage brands, geographic regions, states, and retailer performance.
+![Tableau Desktop](https://img.shields.io/badge/Tableau%20Desktop-305B86?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-397251?style=flat-square)
 
-> **Project type:** Data Visualization & Business Intelligence  
-> **Tools:** Tableau Desktop, Microsoft Excel  
-> **Dataset file:** `excel dashboard- coca cola.xlsx`  
-> **Packaged workbook:** `PROJECT.twbx`
+Explore beverage sales, units sold, and operating profit by brand, retailer, and region. Start with the full dashboard, then filter to one region to see how the retailer ranking changes.
 
----
+| Open the dashboard | Inspect the underlying records |
+| --- | --- |
+| [Tableau workbook · TWBX](PROJECT.twbx) | [Source data · Excel](excel%20dashboard-%20coca%20cola.xlsx) |
 
 ## Table of Contents
 
@@ -191,15 +190,3 @@ Add only files you intend to share. If you publish a screenshot or video, add it
 - Improve tooltips with concise contextual details.
 - Publish the dashboard to Tableau Public if permitted, and add the published URL here.
 - Add a short demonstration video and link it below.
-
-## Project Links
-
-- **Dashboard screenshot:** `dashboard-screenshot.png` (add after capturing the final dashboard)
-- **Demonstration video:** Add your video URL here.
-- **Tableau Public:** Add your published dashboard URL here, if applicable.
-
----
-
-*Created as a Tableau data visualization and dashboarding project using the supplied Coca-Cola sales workbook.*
-"# Tableau-Project" 
-# Tableau-Project
